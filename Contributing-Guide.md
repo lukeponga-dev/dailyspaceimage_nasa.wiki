@@ -166,5 +166,3 @@ Key principles:
 
 This guide outlines how to contribute effectively to the NASA Daily Space Image Viewer.  
 Following these standards ensures a smooth workflow and helps maintain a high‑quality codebase.
-
-The next page will cover the Support Guide or any additional documentation you want to add.

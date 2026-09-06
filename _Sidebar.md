@@ -6,9 +6,13 @@
 - [[About the Project]]
 
 ## Core Documentation
+
+### Architecture & Structure
 - [[Architecture]]
 - [[Components]]
 - [[API Reference]]
+
+### Development & Workflow
 - [[Development Guide]]
 - [[Deployment Guide]]
 - [[Error Handling]]
@@ -28,3 +32,7 @@
 
 ## Meta
 - [[Changelog]]
+
+## Index & Help
+- [[Wiki Navigation Index]]
+- [[How to Use This Wiki]]

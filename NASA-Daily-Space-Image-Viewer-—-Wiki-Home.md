@@ -1,5 +1,3 @@
-# NASA Daily Space Image Viewer — Wiki Home
-
 Welcome to the official wiki for NASA Daily Space Image Viewer — a modern, image-focused web app for browsing NASA’s Astronomy Picture of the Day (APOD).
 
 This wiki provides deeper documentation, architecture notes, component explanations, and development guides beyond the main README.
